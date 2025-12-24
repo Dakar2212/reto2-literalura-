@@ -51,4 +51,4 @@ El sistema cuenta con un menú interactivo con las siguientes opciones:
     ```
 
 ## ✒️ Autor
-Desarrollado por **[Tu Nombre]**.
+Desarrollado por Juan Sebastian Baracaldo Carrillo.
